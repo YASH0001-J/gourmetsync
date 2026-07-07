@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Montserrat", sans-serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-primary: #b51c01;
+  --color-primary-container: #d9371b;
+  --color-on-primary: #ffffff;
+  
+  --color-background: #fff8f6;
+  --color-on-surface: #271814;
+  --color-on-surface-variant: #5b403b;
+
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #fff0ee;
+  --color-surface-container: #ffe9e5;
+  --color-surface-container-high: #ffe2dc;
+  --color-surface-container-highest: #fadcd6;
+
+  --color-outline-variant: #e4beb6;
+  
+  --color-tertiary-container: #007f9b;
+  --color-on-tertiary-container: #fafdff;
+}
+
+@layer utilities {
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@keyframes pulse-ring {
+  0% { transform: scale(.33); opacity: 0.8; }
+  80%, 100% { opacity: 0; }
+}
+
+.active-pulse-ring {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: #b51c01;
+  animation: pulse-ring 1.5s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "GourmetSync",
+  "description": "Interactive restaurant QR ordering, kitchen dispatch (KDS), and manager analytics system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
